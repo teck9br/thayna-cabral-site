@@ -702,4 +702,346 @@ POSTS = [
         fontes=['ec103', 'l8213'],
         publicado=D, atualizado=D_FONTES, publicar=True,
     ),
+
+    # ============================================================ Trabalhista (30/11/2026)
+    dict(
+        area='trab',
+        slug='pedido-de-demissao-direitos',
+        hub='verbas-rescisorias',
+        crumb='Pedido de demissão',
+        title='Pedido de demissão: quais são os direitos de quem pede para sair',
+        seo='Pedido de Demissão: Direitos, Aviso Prévio e FGTS',
+        desc='O que você recebe quando pede demissão, como fica o aviso prévio, o FGTS e o seguro-desemprego, e quando o acordo com a empresa pode valer mais a pena.',
+        lead='Pedir para sair da empresa não tira todos os seus direitos, mas tira alguns importantes. Veja o que entra na rescisão, como funciona o aviso prévio e o que conferir antes de entregar a carta.',
+        answer='Quem pede demissão recebe <strong>saldo de salário, 13º proporcional e férias vencidas e proporcionais com 1/3</strong>. Não tem direito à multa de 40% do FGTS, ao saque do FGTS nem ao seguro-desemprego. Precisa cumprir <strong>30 dias de aviso prévio</strong> ou ter esse valor descontado, a não ser que a empresa dispense. A empresa tem 10 dias, contados do fim do contrato, para pagar a rescisão.',
+        secoes=[
+            ('O que entra na rescisão de quem pede demissão?', '''
+<div class="table-wrap"><table>
+<tr><th>Você recebe</th><th>Você não recebe</th></tr>
+<tr><td>Saldo de salário (os dias trabalhados no mês da saída)</td><td>Multa de 40% do FGTS</td></tr>
+<tr><td>13º salário proporcional (1/12 por mês com 15 dias ou mais de trabalho no ano)</td><td>Saque do FGTS</td></tr>
+<tr><td>Férias vencidas com 1/3, se houver, e em dobro se o prazo para a empresa concedê-las já tinha passado</td><td>Seguro-desemprego</td></tr>
+<tr><td>Férias proporcionais com 1/3, mesmo com menos de 1 ano de empresa (Súmula 261 do TST)</td><td>Aviso prévio indenizado pago pela empresa</td></tr>
+</table></div>
+<p>Horas extras, comissões e adicionais do último mês também entram. As horas extras habituais refletem nas férias e no 13º: esse é um dos erros mais comuns no cálculo, explicado na página de <a href="/verbas-rescisorias/">verbas rescisórias</a>.</p>'''),
+            ('Preciso cumprir o aviso prévio?', '''
+<p>Sim. Quem pede demissão deve avisar a empresa com <strong>30 dias</strong> de antecedência e trabalhar nesse período. Se não cumprir, a empresa pode <strong>descontar o salário</strong> correspondente da rescisão (art. 487, § 2º, da CLT).</p>
+<ul>
+<li>A empresa pode <strong>dispensar</strong> o cumprimento. Nesse caso, não há desconto. Peça a dispensa por escrito.</li>
+<li>Os dias a mais do aviso proporcional (3 por ano de casa, até 90 dias) são um direito de quem é demitido. O TST entende que quem pede demissão cumpre só os 30 dias.</li>
+<li>A redução de 2 horas por dia ou de 7 dias corridos durante o aviso vale só quando a demissão é feita pela empresa (art. 488 da CLT).</li>
+</ul>'''),
+            ('O que acontece com o FGTS de quem pede demissão?', '''
+<p>O dinheiro <strong>continua seu</strong> e fica depositado na conta do FGTS, com rendimento, mas não pode ser sacado na saída. Ele pode ser retirado mais tarde em outras situações previstas na Lei 8.036/1990, por exemplo:</p>
+<ul>
+<li>numa futura demissão sem justa causa;</li>
+<li>na aposentadoria;</li>
+<li>na compra da casa própria;</li>
+<li>depois de 3 anos seguidos sem nenhum depósito na conta;</li>
+<li>no saque-aniversário, se você tiver aderido a ele.</li>
+</ul>
+<p>Antes de sair, baixe o extrato no aplicativo do FGTS e confira se todos os meses foram depositados. Depósitos faltando podem ser cobrados da empresa mesmo depois do pedido de demissão.</p>'''),
+            ('O acordo com a empresa vale mais a pena?', '''
+<p>Desde 2017, a CLT permite a <strong>demissão por acordo</strong> (art. 484-A). Nela, o trabalhador recebe metade do aviso prévio indenizado, multa de 20% do FGTS e pode sacar até 80% do saldo, além das demais verbas integrais. Não há seguro-desemprego.</p>
+<p>O acordo depende da vontade das duas partes: a empresa não é obrigada a aceitar. E ele precisa ser feito como a lei manda. O "acordo por fora", em que a empresa demite sem justa causa e o trabalhador devolve a multa do FGTS, é fraude e traz risco para os dois.</p>'''),
+            ('Quando o pedido de demissão pode ser anulado?', '''
+<ul>
+<li><strong>Pressão ou coação:</strong> carta pronta entregue para assinar, ameaça de justa causa sem motivo ou promessa que não foi cumprida. Mensagens e testemunhas ajudam a provar.</li>
+<li><strong>A falta grave era da empresa:</strong> se você só quer sair porque o salário atrasa, o FGTS não é depositado ou há assédio, o caminho pode ser a <a href="/rescisao-indireta/">rescisão indireta</a>, que garante as verbas da demissão sem justa causa. Pedir demissão nesses casos faz você abrir mão desses valores.</li>
+<li><strong>Empregado com estabilidade:</strong> o pedido de demissão de quem tem estabilidade só vale com a assistência do sindicato (art. 500 da CLT). A Justiça do Trabalho aplica essa regra, por exemplo, à gestante e a quem voltou de <a href="/blog/estabilidade-acidente-de-trabalho/">afastamento por acidente de trabalho</a>.</li>
+</ul>'''),
+            ('Como pedir demissão do jeito certo', '''
+<ol class="steps-l">
+<li><strong>Faça o pedido por escrito</strong>, com data, em duas vias, e fique com uma assinada pela empresa.</li>
+<li><strong>Combine o aviso prévio:</strong> se não for cumprir os 30 dias, peça a dispensa por escrito.</li>
+<li><strong>Confira o termo de rescisão</strong> (TRCT) e o extrato do FGTS antes de assinar.</li>
+<li><strong>Acompanhe o prazo:</strong> a empresa tem 10 dias, contados do fim do contrato, para pagar. Se atrasar, deve uma multa de um salário (art. 477, § 8º, da CLT).</li>
+<li><strong>Guarde tudo:</strong> carta, contracheques, termo de rescisão e comprovantes. Diferenças podem ser cobradas em até 2 anos.</li>
+</ol>'''),
+        ],
+        faq=[
+            ('Quem pede demissão tem direito ao seguro-desemprego?', 'Não. O seguro-desemprego é pago a quem foi demitido sem justa causa, inclusive na rescisão indireta reconhecida pela Justiça. No pedido de demissão e no acordo do art. 484-A ele não é devido.'),
+            ('Posso pedir demissão e não cumprir o aviso prévio?', 'Pode, mas a empresa tem o direito de descontar da rescisão o salário correspondente aos 30 dias. Se a empresa concordar em dispensar o aviso, não há desconto: peça essa dispensa por escrito.'),
+            ('Pedi demissão com menos de um ano de empresa. Recebo férias?', 'Sim. As férias proporcionais com 1/3 são devidas a quem pede demissão, mesmo antes de completar 12 meses de empresa (Súmula 261 do TST).'),
+            ('Posso desistir do pedido de demissão?', 'Durante o aviso prévio, você pode voltar atrás, mas a empresa decide se aceita ou não a reconsideração (art. 489 da CLT). Se aceitar, o contrato continua normalmente.'),
+        ],
+        cta=('Vai pedir demissão ou já pediu?', 'Antes de assinar, vale conferir se a saída não deveria ser uma rescisão indireta e se a conta da rescisão está certa.'),
+        wa='Olá, Dra. Thayná! Li o artigo sobre pedido de demissão e quero tirar uma dúvida sobre a minha rescisão.',
+        rel=['justa-causa-direitos', 'estabilidade-acidente-de-trabalho'],
+        fontes=['clt', 'l8036'],
+        publicado='2026-11-30', atualizado='2026-11-30', publicar=True,
+    ),
+    dict(
+        area='trab',
+        slug='justa-causa-direitos',
+        hub='verbas-rescisorias',
+        crumb='Justa causa',
+        title='Demissão por justa causa: motivos, direitos e como contestar',
+        seo='Justa Causa: Motivos, Direitos e Como Contestar',
+        desc='Quais motivos permitem a demissão por justa causa, o que o trabalhador ainda recebe e como contestar na Justiça do Trabalho quando a punição é injusta.',
+        lead='A justa causa é a punição mais grave do contrato de trabalho e tira quase todos os direitos da rescisão. Por isso a lei limita os motivos e exige que a empresa prove o que aconteceu.',
+        answer='A empresa só pode demitir por justa causa nos casos do <strong>art. 482 da CLT</strong>, como desonestidade, negligência repetida, embriaguez em serviço, abandono de emprego e agressão. Mesmo assim, o trabalhador recebe o <strong>saldo de salário e as férias vencidas com 1/3</strong>, e o FGTS continua na conta. Se a falta não foi grave, não foi provada ou a punição veio muito depois do fato, a justa causa pode ser revertida na Justiça do Trabalho, em até 2 anos após a saída.',
+        secoes=[
+            ('Quais são os motivos de justa causa?', '''
+<p>A lista está no art. 482 da CLT. A empresa não pode inventar outros motivos:</p>
+<ul>
+<li><strong>improbidade:</strong> desonestidade, como furto, fraude no ponto ou atestado falso;</li>
+<li><strong>incontinência de conduta ou mau procedimento:</strong> comportamento grave e incompatível com o ambiente de trabalho;</li>
+<li><strong>concorrência com a empresa</strong> sem permissão, de forma habitual;</li>
+<li><strong>condenação criminal</strong> definitiva, sem suspensão da pena;</li>
+<li><strong>desídia:</strong> negligência repetida, como faltas e atrasos frequentes depois de advertências;</li>
+<li><strong>embriaguez</strong> habitual ou em serviço;</li>
+<li><strong>violação de segredo</strong> da empresa;</li>
+<li><strong>indisciplina ou insubordinação:</strong> descumprir as regras gerais da empresa ou uma ordem direta do chefe;</li>
+<li><strong>abandono de emprego;</strong></li>
+<li><strong>ofensas ou agressões</strong> contra colegas, clientes ou superiores, salvo em legítima defesa;</li>
+<li><strong>prática constante de jogos de azar;</strong></li>
+<li><strong>perda da habilitação</strong> exigida para a profissão por culpa intencional do empregado, como o motorista que perde a CNH (incluída em 2017).</li>
+</ul>
+<p>O alcoolismo crônico é tratado pelo TST como doença: em regra, a empresa deve encaminhar o empregado para tratamento, e não aplicar a justa causa.</p>'''),
+            ('O que a empresa precisa provar?', '''
+<p>Quem alega a justa causa é a empresa, e é ela que precisa provar. A Justiça do Trabalho confere, além do fato:</p>
+<ul>
+<li><strong>gravidade:</strong> a falta precisa ser séria o bastante para impedir a continuação do contrato;</li>
+<li><strong>imediatidade:</strong> a punição deve vir logo depois que a empresa soube do fato. Esperar semanas ou meses pode ser visto como perdão;</li>
+<li><strong>proporcionalidade:</strong> faltas leves pedem advertência e suspensão antes da demissão. A suspensão não pode passar de 30 dias (art. 474 da CLT);</li>
+<li><strong>uma punição por fato:</strong> quem já foi advertido ou suspenso por um ato não pode ser demitido pelo mesmo ato.</li>
+</ul>'''),
+            ('O que recebe quem é demitido por justa causa?', '''
+<div class="table-wrap"><table>
+<tr><th>Recebe</th><th>Não recebe</th></tr>
+<tr><td>Saldo de salário</td><td>Aviso prévio</td></tr>
+<tr><td>Férias vencidas com 1/3, se houver</td><td>13º proporcional (art. 3º da Lei 4.090/1962)</td></tr>
+<tr><td>Salário-família proporcional, se for o caso</td><td>Férias proporcionais (Súmula 171 do TST)</td></tr>
+<tr><td>Depósitos do FGTS, que continuam na conta</td><td>Saque e multa de 40% do FGTS, e seguro-desemprego</td></tr>
+</table></div>
+<p>O prazo de 10 dias para pagar a rescisão também vale na justa causa. E a empresa não pode anotar a justa causa na carteira de trabalho: anotação que prejudique a imagem do trabalhador é proibida (art. 29, § 4º, da CLT).</p>'''),
+            ('Quando se caracteriza o abandono de emprego?', '''
+<p>A lei não fixa um número de dias, mas a Justiça do Trabalho costuma considerar <strong>30 dias seguidos de faltas sem justificativa</strong>, somados à intenção de não voltar. O mesmo prazo vale para quem não retorna depois do fim do benefício do INSS (Súmula 32 do TST). Antes de aplicar a justa causa, a empresa costuma convocar o empregado por telegrama ou carta.</p>
+<p>Se você está sem trabalhar porque o INSS deu alta e a empresa não aceita a sua volta, a situação é outra: veja <a href="/blog/inss-negou-quem-paga-salario/">quem paga o salário no limbo previdenciário</a>.</p>'''),
+            ('Como reverter a justa causa?', '''
+<ol class="steps-l">
+<li><strong>Não assine confissão.</strong> Assinar o comunicado da demissão só prova que você foi avisado. Se não concordar, escreva "ciente, mas não concordo".</li>
+<li><strong>Reúna provas:</strong> mensagens, advertências anteriores (ou a falta delas), registros de ponto, atestados e nomes de testemunhas.</li>
+<li><strong>Entre com a ação</strong> na Justiça do Trabalho em até 2 anos após a saída.</li>
+</ol>
+<p>Revertida a justa causa, o trabalhador recebe tudo o que receberia numa demissão sem justa causa: aviso prévio, 13º e férias proporcionais, multa de 40% e saque do FGTS e as guias do seguro-desemprego ou a indenização correspondente. Quando a acusação foi ofensiva e sem prova, como acusar de furto, também pode caber indenização por danos morais.</p>'''),
+        ],
+        faq=[
+            ('Sou obrigado a assinar a carta de justa causa?', 'Não. A assinatura só confirma que você recebeu o comunicado, não que concorda com ele. Se você se recusar, a empresa costuma registrar a recusa com testemunhas. Você pode assinar escrevendo "ciente, mas não concordo".'),
+            ('Faltar alguns dias dá justa causa?', 'Faltas isoladas, em regra, levam a desconto do dia, advertência ou suspensão. Faltas repetidas depois de punições anteriores podem caracterizar desídia, e 30 dias seguidos sem justificativa podem caracterizar abandono de emprego.'),
+            ('Quem tem estabilidade pode ser demitido por justa causa?', 'Pode, se cometer falta grave comprovada. Para alguns estáveis, como o dirigente sindical, a empresa precisa antes provar a falta em processo na Justiça do Trabalho (inquérito para apuração de falta grave).'),
+            ('A justa causa aparece para o próximo empregador?', 'Não deveria. A empresa não pode anotar a justa causa na carteira de trabalho, e passar informações que prejudiquem o ex-empregado pode gerar indenização.'),
+        ],
+        cta=('Recebeu uma justa causa que considera injusta?', 'O prazo para contestar é de 2 anos após a saída, mas as provas, como testemunhas e mensagens, ficam mais difíceis de reunir com o tempo.'),
+        wa='Olá, Dra. Thayná! Li o artigo sobre justa causa e quero saber se a minha demissão pode ser revertida.',
+        rel=['pedido-de-demissao-direitos', 'estabilidade-acidente-de-trabalho', 'inss-negou-quem-paga-salario'],
+        fontes=['clt', 'l4090'],
+        publicado='2026-11-30', atualizado='2026-11-30', publicar=True,
+    ),
+    dict(
+        area='trab',
+        slug='estabilidade-acidente-de-trabalho',
+        hub='acidente-de-trabalho',
+        crumb='Estabilidade por acidente',
+        title='Estabilidade por acidente de trabalho: quem tem direito e por quanto tempo',
+        seo='Estabilidade por Acidente de Trabalho: a Regra dos 12 Meses',
+        desc='Quem sofre acidente de trabalho tem 12 meses de estabilidade depois do auxílio do INSS. Veja quem tem direito, quando começa e o que fazer se for demitido.',
+        lead='Depois de um acidente ou de uma doença causada pelo trabalho, a lei protege o emprego por um ano. Mas a estabilidade tem requisitos, e muitos trabalhadores ficam sem ela por causa de um detalhe no benefício do INSS.',
+        answer='O trabalhador que sofre acidente de trabalho ou doença ocupacional e fica <strong>afastado mais de 15 dias, recebendo o auxílio acidentário do INSS</strong>, tem estabilidade de <strong>12 meses</strong> contados do fim do benefício (art. 118 da Lei 8.213/1991). Nesse período, a empresa não pode demiti-lo sem justa causa. Se demitir, o trabalhador pode pedir a volta ao emprego ou a indenização dos salários do período.',
+        secoes=[
+            ('Quem tem direito à estabilidade?', '''
+<p>Segundo o TST (Súmula 378, II), a estabilidade exige dois requisitos:</p>
+<ul>
+<li><strong>afastamento por mais de 15 dias</strong> por causa do acidente ou da doença;</li>
+<li><strong>recebimento do auxílio por incapacidade temporária acidentário</strong>, o antigo auxílio-doença acidentário, que o INSS identifica como espécie 91 (B91).</li>
+</ul>
+<p>Há uma exceção importante: se a <strong>doença ocupacional</strong> só for descoberta depois da demissão, mas ficar provado que ela tem relação com o trabalho, a estabilidade também é reconhecida. A regra vale ainda para o <strong>contrato de experiência</strong> e outros contratos por prazo determinado (Súmula 378, III, do TST).</p>
+<p>O acidente no trajeto entre a casa e o trabalho é equiparado a acidente de trabalho pela Lei 8.213/1991 (art. 21, IV, d).</p>'''),
+            ('Quando começa e quando termina a estabilidade?', '''
+<p>Os 12 meses começam no dia seguinte ao <strong>fim do auxílio acidentário</strong>, ou seja, na volta ao trabalho. Durante o afastamento, o contrato fica suspenso, mas a empresa continua obrigada a depositar o FGTS (art. 15, § 5º, da Lei 8.036/1990).</p>
+<p>Se, depois da alta, você passar a receber o <strong>auxílio-acidente</strong> (a indenização de 50% paga a quem ficou com sequela), a estabilidade continua a mesma: ela não depende desse segundo benefício.</p>'''),
+            ('E se o INSS pagou o auxílio comum, e não o acidentário?', '''
+<p>Acontece muito quando a empresa não emite a CAT: o INSS concede o auxílio comum (B31), e a estabilidade parece não existir. Há dois caminhos, que podem correr juntos:</p>
+<ul>
+<li><strong>no INSS</strong>, pedir a mudança do benefício para acidentário, com a CAT (que o próprio trabalhador pode emitir) e laudos que mostrem a relação com o trabalho. Se o pedido for negado, veja <a href="/auxilio-doenca-negado/">auxílio-doença negado</a>;</li>
+<li><strong>na Justiça do Trabalho</strong>, provar a relação entre a doença e o trabalho, por perícia. Reconhecida essa relação, o juiz pode garantir a estabilidade mesmo com o benefício comum.</li>
+</ul>
+<p>Os requisitos do benefício em si estão em <a href="/blog/auxilio-doenca-quem-tem-direito/">auxílio-doença: quem tem direito</a>.</p>'''),
+            ('Fui demitido durante a estabilidade. E agora?', '''
+<p>A demissão sem justa causa nesse período pode ser revertida de duas formas:</p>
+<ul>
+<li><strong>reintegração:</strong> a volta ao emprego, com os salários do tempo em que ficou fora;</li>
+<li><strong>indenização:</strong> quando a volta não é recomendável ou o período de 12 meses já terminou, o trabalhador recebe os salários e demais direitos do período restante (Súmula 396 do TST).</li>
+</ul>
+<p>Entrar com a ação depois do fim dos 12 meses não tira o direito à indenização, desde que se respeite o prazo de 2 anos após a saída (Orientação Jurisprudencial 399 da SDI-1 do TST). A estabilidade não impede a justa causa quando há falta grave comprovada, e o pedido de demissão de quem tem estabilidade só vale com a assistência do sindicato (art. 500 da CLT).</p>'''),
+            ('Quais outros direitos o acidentado tem?', '''
+<p>A estabilidade é só uma parte da proteção. Quem sofre acidente de trabalho também pode ter direito ao auxílio-acidente, à indenização por danos morais, materiais e estéticos quando a empresa teve culpa e à pensão mensal em caso de sequela permanente. Os detalhes estão na página de <a href="/acidente-de-trabalho/">acidente de trabalho</a>.</p>'''),
+        ],
+        faq=[
+            ('Fiquei afastado só 10 dias. Tenho estabilidade?', 'Em regra, não: a estabilidade exige afastamento de mais de 15 dias com auxílio acidentário do INSS. A exceção é a doença ocupacional descoberta depois da demissão e ligada ao trabalho.'),
+            ('Tenho estabilidade no contrato de experiência?', 'Sim. O TST reconhece a estabilidade por acidente de trabalho também nos contratos por prazo determinado, como o de experiência (Súmula 378, III).'),
+            ('A empresa pode me mudar de função quando eu voltar?', 'Pode readaptar você numa função compatível com as limitações apontadas pelo médico, sem reduzir o salário. A readaptação não pode ser usada como punição.'),
+            ('Recebo salário durante a estabilidade?', 'Sim. Na estabilidade você está trabalhando normalmente, com salário e todos os direitos. Ela só impede a demissão sem justa causa.'),
+        ],
+        cta=('Foi demitido depois de voltar de um afastamento?', 'A estabilidade depende do tipo de benefício pago pelo INSS e das provas da relação entre a doença e o trabalho, e os dois lados precisam ser conferidos juntos.'),
+        wa='Olá, Dra. Thayná! Li o artigo sobre estabilidade por acidente de trabalho e quero tirar uma dúvida sobre o meu caso.',
+        rel=['justa-causa-direitos', 'auxilio-doenca-quem-tem-direito', 'inss-negou-quem-paga-salario'],
+        fontes=['l8213', 'clt', 'l8036'],
+        publicado='2026-11-30', atualizado='2026-11-30', publicar=True,
+    ),
+
+    # ============================================================ Cível (30/11/2026)
+    dict(
+        area='civ',
+        slug='pensao-alimenticia-valor',
+        hub='pensao-alimenticia-natal',
+        crumb='Valor da pensão',
+        title='Valor da pensão alimentícia: como é calculado e se existe a regra dos 30%',
+        seo='Valor da Pensão Alimentícia: Como É Calculado e os 30%',
+        desc='Não existe percentual fixo em lei para a pensão alimentícia. Veja como o juiz define o valor, sobre o que o desconto incide e o que fazer quando a renda muda.',
+        lead='A pergunta mais comum sobre pensão é "quanto vou pagar" ou "quanto vou receber". A resposta depende de fatores que a lei manda pesar juntos, e não de uma tabela.',
+        answer='Não existe percentual fixo: o valor é definido pela <strong>necessidade de quem recebe e pela possibilidade de quem paga</strong>, de forma proporcional (art. 1.694, § 1º, do Código Civil). Os 30% do salário são só uma referência popular. Quando quem paga tem emprego formal, a pensão costuma ser um percentual descontado em folha; quando é autônomo ou está desempregado, costuma ser um valor fixo ou uma fração do salário mínimo.',
+        secoes=[
+            ('Como o juiz define o valor da pensão?', '''
+<p>O juiz olha para três pontos ao mesmo tempo:</p>
+<ul>
+<li><strong>a necessidade de quem recebe:</strong> alimentação, parte da moradia e das contas da casa, escola e material, saúde e remédios, transporte, roupas e lazer. Vale levar uma lista das despesas, com comprovantes;</li>
+<li><strong>a possibilidade de quem paga:</strong> salário, outras rendas e o padrão de vida que ele mostra, como carro, viagens e gastos nas redes sociais, quando a renda declarada parece menor que a real;</li>
+<li><strong>a proporcionalidade:</strong> os dois pais sustentam o filho, cada um conforme os seus recursos (art. 1.703 do Código Civil). Quem fica com a criança também contribui, com o cuidado diário e com as despesas da casa.</li>
+</ul>'''),
+            ('De onde vem a regra dos 30%?', '''
+<p>Os 30% <strong>não estão em nenhuma lei</strong>. O número se popularizou porque aparece em muitos acordos, mas a pensão pode ficar abaixo ou acima disso. Um filho com gastos de saúde altos pode precisar de mais; um pai com renda baixa e outros filhos para sustentar pode pagar menos. Quando há vários filhos, o juiz considera o total, para que a pensão de todos caiba na renda de quem paga.</p>'''),
+            ('Sobre quais valores o percentual incide?', '''
+<p>Depende do que estiver escrito no acordo ou na decisão. A fórmula mais comum é um percentual dos <strong>rendimentos brutos, menos os descontos obrigatórios</strong> (INSS e Imposto de Renda). Exemplo: com renda líquida desses descontos de R$ 2.700 e pensão de 20%, o valor fica em R$ 540.</p>
+<ul>
+<li>o STJ decidiu, em recurso repetitivo (Tema 192), que a pensão fixada em percentual incide sobre o <strong>13º salário e o terço de férias</strong>;</li>
+<li>o STJ também já entendeu que as <strong>horas extras</strong> entram na base, porque aumentam a renda de quem paga;</li>
+<li>o <strong>FGTS</strong> e outras verbas de indenização, em regra, ficam de fora.</li>
+</ul>'''),
+            ('E quando quem paga é autônomo ou está desempregado?', '''
+<p>Sem salário fixo, a pensão costuma ser definida em <strong>valor fixo</strong> ou em <strong>fração do salário mínimo</strong>, que é reajustada todo ano junto com o mínimo. O desemprego não acaba com a obrigação: quem perdeu a renda precisa pedir a revisão na Justiça. Enquanto não houver nova decisão, o valor anterior continua valendo, e as parcelas não pagas viram dívida.</p>'''),
+            ('Dá para mudar o valor depois?', '''
+<p>Sim. Se a situação de quem paga ou de quem recebe mudar, qualquer um dos dois pode pedir a <strong>revisão</strong> (art. 1.699 do Código Civil): para aumentar, quando a criança passa a ter novas despesas ou a renda de quem paga cresce; para diminuir, quando quem paga perde renda ou tem outro filho para sustentar. A mudança não é automática e depende de decisão judicial ou de acordo homologado.</p>
+<p>Para pedir, revisar ou cobrar a pensão, veja a página de <a href="/pensao-alimenticia-natal/">pensão alimentícia</a>. Se os pais estão se separando, a pensão pode ser definida junto com o <a href="/divorcio-natal/">divórcio</a>.</p>'''),
+        ],
+        faq=[
+            ('Quem não tem emprego precisa pagar pensão?', 'Sim. A obrigação existe mesmo sem emprego formal. O valor é ajustado à realidade de quem paga, muitas vezes em fração do salário mínimo, mas não deixa de existir.'),
+            ('A pensão incide sobre o 13º e as férias?', 'Quando a pensão é fixada em percentual do salário, sim: o STJ decidiu que ela incide sobre o 13º salário e o terço constitucional de férias (Tema 192).'),
+            ('Posso pagar a escola direto em vez de depositar a pensão?', 'Só se isso estiver previsto no acordo ou na decisão. Pagar despesas por conta própria, no lugar do valor fixado, pode não ser descontado da dívida da pensão.'),
+            ('Ter outro filho diminui a pensão do primeiro?', 'Pode diminuir, mas não automaticamente. O novo filho é um fato que pode ser levado à Justiça num pedido de revisão, e o juiz avalia a renda e as necessidades de todos.'),
+        ],
+        cta=('Precisa definir ou rever o valor da pensão?', 'O cálculo depende das despesas da criança e da renda de cada um dos pais, e os documentos certos fazem diferença.'),
+        wa='Olá, Dra. Thayná! Li o artigo sobre o valor da pensão alimentícia e quero tirar uma dúvida.',
+        rel=['divorcio-em-cartorio', 'pensao-por-morte-filhos'],
+        fontes=['cc', 'cpc'],
+        publicado='2026-11-30', atualizado='2026-11-30', publicar=True,
+    ),
+    dict(
+        area='civ',
+        slug='divorcio-em-cartorio',
+        hub='divorcio-natal',
+        crumb='Divórcio em cartório',
+        title='Divórcio em cartório: requisitos, documentos, custo e prazo',
+        seo='Divórcio em Cartório: Requisitos, Documentos e Custo',
+        desc='Quando o divórcio pode ser feito em cartório, quais documentos levar, quanto custa e quanto tempo leva, e o que muda quando o casal tem filhos menores.',
+        lead='Quando o casal está de acordo, o divórcio pode ser resolvido em cartório, sem processo, muitas vezes em poucas semanas. Veja os requisitos e o passo a passo.',
+        answer='O divórcio pode ser feito em cartório quando os dois estão de <strong>acordo</strong> sobre o fim do casamento e a divisão dos bens, com a presença de <strong>advogado</strong> (art. 733 do Código de Processo Civil). Se houver filhos menores ou incapazes, a guarda, a convivência e a pensão precisam já ter sido resolvidas na Justiça. Não há tempo mínimo de casamento, e o casal pode escolher qualquer cartório de notas do país.',
+        secoes=[
+            ('Quem pode se divorciar em cartório?', '''
+<ul>
+<li><strong>Casais de acordo:</strong> os dois querem o divórcio e concordam sobre a partilha dos bens, a pensão entre eles (se houver) e o nome.</li>
+<li><strong>Com advogado:</strong> a lei exige a assistência de advogado na escritura. Um único advogado pode atender o casal.</li>
+<li><strong>Com filhos menores, só depois da Justiça:</strong> desde 2024, as regras do CNJ (Resolução 35/2007, alterada pela Resolução 571/2024) admitem o divórcio em cartório de quem tem filhos menores ou incapazes, desde que guarda, convivência e pensão já tenham sido definidas em processo judicial.</li>
+</ul>
+<p>Não é preciso separação antes, nem prazo mínimo de casamento, nem apontar culpado (Emenda Constitucional 66/2010).</p>'''),
+            ('Quais documentos levar?', '''
+<ul>
+<li>certidão de casamento atualizada (muitos cartórios pedem emitida há até 90 dias) e pacto antenupcial, se houver;</li>
+<li>documento de identidade e CPF dos dois, com profissão e endereço;</li>
+<li>certidões de nascimento dos filhos e, se forem menores ou incapazes, a decisão judicial sobre guarda, convivência e pensão;</li>
+<li>documentos dos bens: matrículas atualizadas dos imóveis, documentos de veículos, extratos e contratos;</li>
+<li>o acordo sobre a partilha e o nome, que o advogado transforma na minuta da escritura.</li>
+</ul>'''),
+            ('Quanto custa o divórcio em cartório?', '''
+<p>O custo tem três partes:</p>
+<ul>
+<li><strong>emolumentos do cartório:</strong> os valores são fixados por lei de cada estado e, quando há bens, costumam variar conforme o valor da partilha;</li>
+<li><strong>honorários do advogado</strong>, combinados em contrato escrito, de acordo com a tabela da OAB;</li>
+<li><strong>imposto</strong>, só se a partilha for desigual: quando um fica com mais do que a sua metade sem compensar o outro, o excesso pode ser tributado como doação (no Rio Grande do Norte, pelo ITCMD).</li>
+</ul>
+<p>Quem não pode pagar os emolumentos pode pedir a gratuidade ao cartório, declarando essa condição.</p>'''),
+            ('Quanto tempo demora?', '''
+<p>Com os documentos em ordem e o acordo pronto, a escritura costuma ser assinada <strong>em poucas semanas</strong>, às vezes em dias. Depois, ela é levada ao cartório onde o casamento foi registrado, para a anotação do divórcio na certidão (averbação), e serve para transferir os bens. A escritura <strong>não precisa de homologação do juiz</strong> (art. 733, § 1º, do Código de Processo Civil).</p>
+<p>O divórcio também pode ser feito <strong>online</strong>, pela plataforma e-Notariado, com videoconferência e assinatura digital. Isso ajuda quando um dos dois mora em outra cidade ou outro país.</p>'''),
+            ('Passo a passo do divórcio em cartório', '''
+<ol class="steps-l">
+<li><strong>Conversem com o advogado</strong> sobre bens, dívidas, pensão entre vocês e o uso do nome.</li>
+<li><strong>Reúnam os documentos</strong> da lista acima.</li>
+<li><strong>Aprovem a minuta</strong> da escritura, preparada pelo advogado e conferida pelo cartório.</li>
+<li><strong>Assinem a escritura</strong>, no cartório ou por videoconferência.</li>
+<li><strong>Averbem o divórcio</strong> na certidão de casamento e registrem a partilha dos imóveis e veículos.</li>
+</ol>'''),
+            ('Quando o divórcio precisa ser na Justiça?', '''
+<p>Quando um dos dois não quer o divórcio ou não há acordo sobre os bens, quando as questões dos filhos menores ainda não foram resolvidas, ou quando não se sabe onde o outro está. Mesmo assim, o divórcio em si pode ser decretado logo no começo do processo. Os caminhos estão explicados na página de <a href="/divorcio-natal/">divórcio</a>, e a pensão dos filhos, em <a href="/blog/pensao-alimenticia-valor/">valor da pensão alimentícia</a>.</p>'''),
+        ],
+        faq=[
+            ('Precisa de advogado para o divórcio em cartório?', 'Sim. A lei exige a assistência de advogado na escritura. Um único advogado pode atender o casal quando há acordo, ou cada um pode ter o seu.'),
+            ('Posso voltar a usar o nome de solteira?', 'Sim. A decisão sobre o nome é tomada na própria escritura, e a mudança aparece na certidão de casamento depois da averbação.'),
+            ('Posso fazer o divórcio em cartório de outra cidade?', 'Pode. As regras do CNJ permitem escolher livremente o cartório de notas, sem depender do lugar onde o casal mora ou casou. O divórcio também pode ser feito online.'),
+            ('E se só um quiser o divórcio?', 'Aí o divórcio precisa ser feito na Justiça. Ele é um direito de cada um e não depende da concordância do outro, então pode ser decretado mesmo contra a vontade do cônjuge.'),
+        ],
+        cta=('Vocês estão de acordo e querem resolver no cartório?', 'Com os documentos certos e o acordo bem escrito, a escritura costuma sair sem idas e vindas.'),
+        wa='Olá, Dra. Thayná! Li o artigo sobre divórcio em cartório e quero saber como fazer o meu.',
+        rel=['pensao-alimenticia-valor', 'quanto-tempo-nome-fica-negativado'],
+        fontes=['cpc', 'ec66', 'cc'],
+        publicado='2026-11-30', atualizado='2026-11-30', publicar=True,
+    ),
+    dict(
+        area='civ',
+        slug='quanto-tempo-nome-fica-negativado',
+        hub='nome-negativado-indevidamente',
+        crumb='Prazo do nome negativado',
+        title='Quanto tempo o nome fica negativado? O prazo de 5 anos explicado',
+        seo='Quanto Tempo o Nome Fica Sujo? O Prazo de 5 Anos',
+        desc='O nome fica no Serasa e no SPC por até 5 anos, contados do vencimento da dívida. Veja o que acontece depois, se a dívida some e quando a negativação é indevida.',
+        lead='Muita gente ouve que "a dívida caduca em 5 anos". Isso é verdade só em parte: o nome sai dos cadastros, mas a dívida pode ter outras consequências.',
+        answer='O nome pode ficar nos cadastros de inadimplentes, como Serasa, SPC e Boa Vista, por <strong>no máximo 5 anos</strong> (art. 43, § 1º, do Código de Defesa do Consumidor), contados do <strong>vencimento da dívida</strong>, e não da data em que o nome foi incluído. Depois disso, a negativação precisa sair, mesmo que a dívida não tenha sido paga. Se a dívida for paga antes, o credor tem <strong>5 dias úteis</strong> para pedir a retirada (Súmula 548 do STJ).',
+        secoes=[
+            ('Como contar os 5 anos?', '''
+<p>O STJ entende que o prazo começa a contar a partir do <strong>vencimento</strong> da dívida que não foi paga. Não importa quando a empresa incluiu o nome no cadastro: uma conta vencida em março de 2021 e negativada só em 2023 precisa sair do cadastro em março de 2026.</p>
+<p>A Súmula 323 do STJ confirma que o limite é de 5 anos, mesmo que o credor ainda possa cobrar a dívida na Justiça por mais tempo.</p>
+<p><strong>Atenção à renegociação:</strong> um acordo novo cria uma dívida nova, com vencimentos novos. Se as parcelas do acordo atrasarem, o nome pode ser negativado de novo, e um novo prazo de 5 anos começa.</p>'''),
+            ('Depois de 5 anos a dívida some?', '''
+<p>Não exatamente. São duas coisas diferentes:</p>
+<ul>
+<li><strong>a negativação</strong> sai depois de 5 anos do vencimento, como explicado acima;</li>
+<li><strong>a dívida</strong> continua existindo até prescrever. Para a maioria das dívidas com contrato ou documento escrito, como empréstimos, cartão e contas, a cobrança na Justiça prescreve em 5 anos (art. 206, § 5º, I, do Código Civil), mas há dívidas com outros prazos.</li>
+</ul>
+<p>Depois da prescrição, o credor não pode mais cobrar na Justiça, e o STJ já decidiu que também não pode continuar cobrando fora dela (Terceira Turma, 2023). Mesmo assim, as plataformas de renegociação costumam oferecer acordos para dívidas antigas. Pagar é uma escolha: quem paga uma dívida prescrita não pode pedir o dinheiro de volta depois (art. 882 do Código Civil).</p>'''),
+            ('O que pode continuar registrado?', '''
+<p>A saída do Serasa e do SPC não apaga tudo. O banco ou a loja com quem você ficou devendo pode manter o histórico interno e recusar novo crédito, e a pontuação de crédito (score) pode levar algum tempo para subir. O <strong>Registrato</strong>, do Banco Central, mostra de graça as operações de crédito ligadas ao seu CPF.</p>'''),
+            ('E o protesto em cartório?', '''
+<p>O protesto é diferente da negativação. O título protestado continua no cartório até ser <strong>cancelado</strong>. Para cancelar, depois de pagar, você leva ao cartório de protesto o título original ou a <strong>carta de anuência</strong> do credor e paga as taxas do cartório (art. 26 da Lei 9.492/1997). Peça a carta de anuência no momento do pagamento.</p>'''),
+            ('Quando a negativação é indevida?', '''
+<ul>
+<li>depois de 5 anos do vencimento;</li>
+<li>quando a dívida já foi paga e o nome continua no cadastro depois de 5 dias úteis;</li>
+<li>quando você não recebeu aviso por escrito antes da inclusão. Quem precisa avisar é o órgão de cadastro (Súmula 359 do STJ);</li>
+<li>quando a dívida não é sua, por exemplo em caso de fraude com os seus documentos.</li>
+</ul>
+<p>Nesses casos, é possível pedir a retirada do nome e, em regra, indenização por danos morais, que o STJ considera presumidos. A exceção é quem já tinha outra negativação legítima na mesma época (Súmula 385 do STJ). O passo a passo está na página de <a href="/nome-negativado-indevidamente/">nome negativado indevidamente</a>. Se o problema é com banco, como empréstimo que você não fez, veja <a href="/direito-bancario-natal/">direito bancário</a>.</p>'''),
+        ],
+        faq=[
+            ('Pagar a dívida faz o nome sair mais rápido?', 'Sim. Depois do pagamento integral, o credor tem 5 dias úteis para pedir a retirada do nome dos cadastros (Súmula 548 do STJ). Guarde o comprovante e consulte o CPF depois do prazo.'),
+            ('Uma dívida de mais de 5 anos aparece no Serasa. Meu nome está sujo?', 'Dívidas antigas podem aparecer como oferta de acordo nas plataformas de renegociação, mas não podem constar como negativação depois de 5 anos do vencimento. Se aparecerem como restrição, salve a consulta e reclame.'),
+            ('Se eu renegociar, o prazo de 5 anos recomeça?', 'O acordo cria uma dívida nova, com novos vencimentos. Se você pagar as parcelas em dia, não há negativação. Se atrasar, o nome pode ser negativado de novo, com um novo prazo.'),
+            ('Consultar o CPF é pago?', 'Não. Serasa, SPC e Boa Vista têm consulta gratuita do CPF, e o Registrato, do Banco Central, mostra de graça os empréstimos e contas em seu nome.'),
+        ],
+        cta=('Seu nome está negativado e você acha que é indevido?', 'A consulta do CPF e os comprovantes mostram se o prazo e o aviso foram respeitados.'),
+        wa='Olá, Dra. Thayná! Li o artigo sobre o prazo do nome negativado e quero tirar uma dúvida.',
+        rel=['divorcio-em-cartorio', 'pensao-alimenticia-valor'],
+        fontes=['cdc', 'cc', 'l9492'],
+        publicado='2026-11-30', atualizado='2026-11-30', publicar=True,
+    ),
 ]

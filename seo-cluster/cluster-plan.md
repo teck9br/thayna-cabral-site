@@ -83,6 +83,21 @@ No total: 1 página de serviço nova e 14 artigos, cerca de 20 mil palavras (art
 - **Sinal de falha:** muitas impressões sem cliques indicam que título ou descrição não convencem; muitos cliques sem `whatsapp_click` no Clarity indicam que a ponte do artigo para a página de serviço não funciona. Nesse caso, reforce a chamada no meio do artigo antes de escrever mais artigos.
 - **Canibalização:** se um artigo começar a aparecer em "advogado … natal" no lugar da página de serviço, o artigo está local demais. Tire "Natal" do título dele.
 
+## Trabalhista e Cível (30/11/2026)
+
+Primeiros artigos fora do Previdenciário, escolhidos pela dúvida mais comum de cada página de serviço (sem medição de volume no Ubersuggest):
+
+| Área | Centro | Artigo (`/blog/…`) | Termo principal |
+|---|---|---|---|
+| Trabalhista | `/verbas-rescisorias/` | pedido-de-demissao-direitos | pedido de demissão direitos |
+| | `/verbas-rescisorias/` | justa-causa-direitos | demissão por justa causa |
+| | `/acidente-de-trabalho/` | estabilidade-acidente-de-trabalho | estabilidade acidente de trabalho |
+| Cível | `/pensao-alimenticia-natal/` | pensao-alimenticia-valor | valor da pensão alimentícia |
+| | `/divorcio-natal/` | divorcio-em-cartorio | divórcio em cartório |
+| | `/nome-negativado-indevidamente/` | quanto-tempo-nome-fica-negativado | quanto tempo o nome fica sujo |
+
+Pontes: justa causa → limbo previdenciário; estabilidade → auxílio-doença; valor da pensão → pensão por morte para filhos. Próximos candidatos: horas extras (como calcular), rescisão indireta (motivos), vínculo de MEI/PJ, inventário em cartório, devolução em dobro de cobrança indevida.
+
 ## Regras de conteúdo (lembrete)
 
 - A Dra. Thayná revisa cada artigo antes de publicar.

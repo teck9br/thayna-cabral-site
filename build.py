@@ -59,6 +59,9 @@ FONTES = {
     'l13058': ('Lei 13.058/2014 (guarda compartilhada)', PL + '_ato2011-2014/2014/lei/l13058.htm'),
     'l11804': ('Lei 11.804/2008 (alimentos gravídicos)', PL + '_ato2007-2010/2008/lei/l11804.htm'),
     'l6858': ('Lei 6.858/1980 (valores deixados por quem faleceu)', PL + 'leis/l6858.htm'),
+    'l8036': ('Lei 8.036/1990 (FGTS)', PL + 'leis/l8036consol.htm'),
+    'l4090': ('Lei 4.090/1962 (13º salário)', PL + 'leis/l4090.htm'),
+    'l9492': ('Lei 9.492/1997 (protesto de títulos)', PL + 'leis/l9492.htm'),
 }
 
 
