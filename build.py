@@ -1491,7 +1491,7 @@ def render(p, atualizado=HOJE):
   <div class="hero__ctas">
     {btn_wa(w)}
     <a class="link" href="#duvidas">Ver perguntas frequentes</a>
-    <p class="wa-note">Conte em poucas palavras o que aconteceu. A conversa é protegida pelo sigilo profissional.</p>
+    <p class="wa-note">Conte em poucas palavras o que aconteceu.</p>
   </div>
   <p class="art-meta">Por <a href="/#sobre">Dra. Thayná Cabral</a>, advogada, {OAB} · Atualizado em {upd(atualizado)}</p>
 </section>
