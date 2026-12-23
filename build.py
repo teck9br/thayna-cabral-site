@@ -256,16 +256,17 @@ PAGES = [
         desc='Auxílio-doença negado ou cortado pelo INSS? Veja os motivos mais comuns, o prazo do recurso e quando entrar na Justiça. Advogada em Natal-RN.',
         eyebrow='Auxílio-doença · Natal-RN',
         h1='Auxílio-doença negado: o que fazer <em>agora.</em>',
-        lead='A negativa do INSS não é o fim. Dependendo do motivo, é possível pedir de novo, recorrer ou entrar na Justiça Federal com uma nova perícia. Explicamos o caminho mais rápido para o seu caso.',
+        lead='A negativa do INSS não é o fim. O prazo para recorrer é, em regra, de 30 dias a partir da ciência da decisão. Dependendo do motivo, também é possível pedir de novo ou entrar na Justiça Federal com uma nova perícia. Explicamos o caminho mais rápido para o seu caso.',
         wa='Olá, Dra. Thayná! Meu auxílio-doença foi negado/cortado e preciso de orientação.',
         secoes=[
-            ('O que é o auxílio-doença hoje?', '''
-<p>Desde a Reforma da Previdência, o auxílio-doença se chama <strong>auxílio por incapacidade temporária</strong>. Ele é pago ao segurado que fica incapaz para o trabalho por mais de 15 dias por doença ou acidente. Os requisitos são:</p>
-<ul>
-<li><strong>qualidade de segurado:</strong> estar contribuindo ou dentro do período de graça;</li>
-<li><strong>carência de 12 contribuições</strong>, que não é exigida em caso de acidente de qualquer natureza nem para doenças graves previstas em lei, como câncer, cardiopatia grave e doença de Parkinson;</li>
-<li><strong>incapacidade comprovada</strong> por perícia médica ou por análise de documentos médicos.</li>
-</ul>'''),
+            ('O que fazer quando o INSS nega o auxílio-doença?', '''
+<ol class="steps-l">
+<li><strong>Novo pedido</strong>, com laudos e exames mais completos, quando o problema foi a documentação.</li>
+<li><strong>Recurso ao Conselho de Recursos da Previdência Social (CRPS)</strong>, em regra no prazo de 30 dias da ciência da decisão, pelo Meu INSS.</li>
+<li><strong>Ação na Justiça Federal</strong>, em que um perito nomeado pelo juiz faz uma nova avaliação. No RN, causas de até 60 salários mínimos tramitam nos Juizados Especiais Federais, sem custas na primeira instância.</li>
+</ol>
+<p>Se o benefício foi <strong>cortado</strong> (cessado), atenção ao <strong>pedido de prorrogação</strong>, que deve ser feito nos 15 dias anteriores à data de cessação. Se o prazo passou, ainda cabem recurso e ação judicial.</p>
+<p>Quando a doença ou o acidente tem relação com o trabalho, o benefício é acidentário: a ação corre na Justiça Estadual e pode haver reflexos trabalhistas, como estabilidade de 12 meses após o retorno.</p>'''),
             ('Por que o INSS nega o auxílio-doença?', '''
 <ul>
 <li><strong>"Não constatação de incapacidade":</strong> o perito do INSS entendeu que você pode trabalhar. É o motivo mais frequente;</li>
@@ -273,14 +274,13 @@ PAGES = [
 <li><strong>doença anterior à filiação</strong> ao INSS;</li>
 <li><strong>documentos médicos incompletos</strong>, sem CID, data de início da doença ou descrição das limitações.</li>
 </ul>'''),
-            ('O que fazer quando o INSS nega o auxílio-doença?', '''
-<ol class="steps-l">
-<li><strong>Novo pedido</strong>, com laudos e exames mais completos, quando o problema foi a documentação.</li>
-<li><strong>Recurso ao CRPS</strong>, em regra no prazo de 30 dias da ciência da decisão, pelo Meu INSS.</li>
-<li><strong>Ação na Justiça Federal</strong>, em que um perito nomeado pelo juiz faz uma nova avaliação. No RN, causas de até 60 salários mínimos tramitam nos Juizados Especiais Federais, sem custas na primeira instância.</li>
-</ol>
-<p>Se o benefício foi <strong>cortado</strong> (cessado), atenção ao <strong>pedido de prorrogação</strong>, que deve ser feito nos 15 dias anteriores à data de cessação. Se o prazo passou, ainda cabem recurso e ação judicial.</p>
-<p>Quando a doença ou o acidente tem relação com o trabalho, o benefício é acidentário: a ação corre na Justiça Estadual e pode haver reflexos trabalhistas, como estabilidade de 12 meses após o retorno.</p>'''),
+            ('O que é o auxílio-doença hoje?', '''
+<p>Desde a Reforma da Previdência, o auxílio-doença se chama <strong>auxílio por incapacidade temporária</strong>. Ele é pago ao segurado que fica incapaz para o trabalho por mais de 15 dias por doença ou acidente. Os requisitos são:</p>
+<ul>
+<li><strong>qualidade de segurado:</strong> estar contribuindo ou dentro do período de graça;</li>
+<li><strong>carência de 12 contribuições</strong>, que não é exigida em caso de acidente de qualquer natureza nem para doenças graves previstas em lei, como câncer, cardiopatia grave e doença de Parkinson;</li>
+<li><strong>incapacidade comprovada</strong> por perícia médica ou por análise de documentos médicos.</li>
+</ul>'''),
             ('Como se preparar para a perícia do INSS?', '''
 <ul>
 <li>Leve laudos recentes com CID, data de início da doença, tratamento e <strong>limitações para o trabalho</strong>;</li>
@@ -508,13 +508,13 @@ PAGES = [
         wa='Olá, Dra. Thayná! A empresa não pagou (ou pagou errado) minha rescisão.',
         secoes=[
             ('O que você recebe em cada tipo de demissão?', '''
-<div class="table-wrap" tabindex="0" role="region" aria-label="Tabela: verbas por tipo de saída"><table>
-<thead><tr><th>Tipo de saída</th><th>Verbas</th></tr></thead>
-<tbody>
-<tr><td>Demissão sem justa causa</td><td>Saldo de salário, aviso prévio, 13º proporcional, férias vencidas e proporcionais com 1/3, saque do FGTS com multa de 40% e seguro-desemprego.</td></tr>
-<tr><td>Pedido de demissão</td><td>Saldo de salário, 13º proporcional, férias vencidas e proporcionais com 1/3. Sem multa do FGTS, sem saque e sem seguro-desemprego.</td></tr>
-<tr><td>Acordo (art. 484-A da CLT)</td><td>Metade do aviso prévio indenizado, multa de 20% do FGTS, saque de até 80% do FGTS e as demais verbas integrais. Sem seguro-desemprego.</td></tr>
-<tr><td>Justa causa</td><td>Saldo de salário e férias vencidas com 1/3.</td></tr>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Tabela: verbas por tipo de saída"><table class="stack" role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader">Tipo de saída</th><th role="columnheader">Verbas</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell">Demissão sem justa causa</td><td role="cell">Saldo de salário, aviso prévio, 13º proporcional, férias vencidas e proporcionais com 1/3, saque do FGTS com multa de 40% e seguro-desemprego.</td></tr>
+<tr role="row"><td role="cell">Pedido de demissão</td><td role="cell">Saldo de salário, 13º proporcional, férias vencidas e proporcionais com 1/3. Sem multa do FGTS, sem saque e sem seguro-desemprego.</td></tr>
+<tr role="row"><td role="cell">Acordo (art. 484-A da CLT)</td><td role="cell">Metade do aviso prévio indenizado, multa de 20% do FGTS, saque de até 80% do FGTS e as demais verbas integrais. Sem seguro-desemprego.</td></tr>
+<tr role="row"><td role="cell">Justa causa</td><td role="cell">Saldo de salário e férias vencidas com 1/3.</td></tr>
 </tbody></table></div>
 <p>O <strong>aviso prévio</strong> é de 30 dias, com mais 3 dias por ano completo de trabalho, até o limite de 90 dias (Lei 12.506/2011).</p>'''),
             ('Qual o prazo para pagar a rescisão e a multa pelo atraso?', '''
@@ -1070,6 +1070,12 @@ PAGES = [
         fontes=['cc', 'cpc', 'l6858'],
     ),
 ]
+# mesma resposta da home (faq-ld): entra no fim do FAQ das páginas que ainda não falam de custo
+FAQ_HONORARIOS = ('Como são cobrados os honorários?', 'Os honorários são apresentados de forma transparente na primeira conversa, em contrato escrito, de acordo com a tabela da OAB/RN e a natureza do seu caso.')
+for _p in PAGES:
+    if not any('onorários' in a for _, a in _p['faq']):
+        _p['faq'].append(FAQ_HONORARIOS)
+
 BY_SLUG = {p['slug']: p for p in PAGES}
 
 AREAS = {
@@ -1119,6 +1125,16 @@ PAGE_CSS = '''
 .prose th,.prose td{padding:14px 16px 14px 0;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 .prose th{font-size:15px;font-weight:600;color:var(--ink)}
 .prose tr:last-child td{border-bottom:0}
+/* tabela com texto longo: no celular cada linha vira título + texto */
+@media (max-width:760px){
+  .prose table.stack{min-width:0}
+  .stack,.stack tbody,.stack tr,.stack td{display:block}
+  .stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .stack tr{padding:16px 0;border-bottom:1px solid var(--line)}
+  .stack tr:last-child{border-bottom:0}
+  .prose .stack td{padding:0;border:0}
+  .prose .stack td:first-child{margin-bottom:4px;font-size:16px;font-weight:600;color:var(--ink)}
+}
 .links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0 24px;margin:0 0 20px;border-top:1px solid var(--line)}
 .prose .links a,.related a{display:flex;flex-direction:column;gap:4px;padding:18px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
 .prose .links a:hover strong,.related a:hover strong{color:var(--gold-d)}
@@ -1367,7 +1383,7 @@ def shell(title, desc, url, og_title, og_type, ld, main, w):
 <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.classList.add('js');setTimeout(function(){{if(!window.FX)document.documentElement.classList.remove('js')}},2500)</script>
-<script src="/assets/js/fx.js" defer></script>
+<script src="/assets/js/fx.js?v=2" defer></script>
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=1)}
 </script>
@@ -1448,6 +1464,7 @@ def render(p, atualizado=HOJE):
   <div class="hero__ctas">
     {btn_wa(w)}
     <a class="link" href="#duvidas">Ver perguntas frequentes</a>
+    <p class="wa-note">Conte em poucas palavras o que aconteceu. A conversa é protegida pelo sigilo profissional.</p>
   </div>
   <p class="art-meta">Por <a href="/#sobre">Dra. Thayná Cabral</a>, advogada, {OAB} · Atualizado em {upd(atualizado)}</p>
 </section>

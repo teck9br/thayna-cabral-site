@@ -25,7 +25,7 @@
 <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.FX)document.documentElement.classList.remove('js')},2500)</script>
-<script src="/assets/js/fx.js" defer></script>
+<script src="/assets/js/fx.js?v=2" defer></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -75,7 +75,7 @@
    "url": "https://thaynacabraladvocacia.com.br/horas-extras/",
    "name": "Horas Extras Não Pagas: Como Cobrar | Advogada Natal",
    "inLanguage": "pt-BR",
-   "dateModified": "2026-11-14",
+   "dateModified": "2026-12-23",
    "about": {
     "@id": "https://thaynacabraladvocacia.com.br/horas-extras/#servico"
    },
@@ -173,6 +173,14 @@
       "@type": "Answer",
       "text": "Dos últimos 5 anos, contados da data da ação, desde que a ação seja proposta em até 2 anos após o fim do contrato."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "Como são cobrados os honorários?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Os honorários são apresentados de forma transparente na primeira conversa, em contrato escrito, de acordo com a tabela da OAB/RN e a natureza do seu caso."
+     }
     }
    ]
   }
@@ -212,9 +220,10 @@ a:hover{color:var(--ink)}
 .ico{width:1em;height:1em;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .skip{position:absolute;left:-9999px;top:0;z-index:100;background:var(--ink);color:#fff;padding:12px 18px}
 .skip:focus{left:0}
+.skip:hover{color:#fff}
 
 /* vidro: fundo fixo com manchas suaves (ouro e azul-noite) e superfícies translúcidas por cima */
-.bg{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(44vw 44vw at 4% 14%,rgba(168,133,63,.24),transparent 70%),radial-gradient(40vw 40vw at 96% 8%,rgba(217,196,154,.45),transparent 70%),radial-gradient(46vw 46vw at 90% 92%,rgba(20,29,51,.12),transparent 70%),radial-gradient(40vw 40vw at 10% 88%,rgba(168,133,63,.16),transparent 70%),#FBFAF7}
+.bg{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(44vw 44vw at 4% 14%,rgba(168,133,63,.18),transparent 70%),radial-gradient(40vw 40vw at 96% 8%,rgba(217,196,154,.34),transparent 70%),radial-gradient(46vw 46vw at 90% 92%,rgba(20,29,51,.08),transparent 70%),radial-gradient(40vw 40vw at 10% 88%,rgba(168,133,63,.12),transparent 70%),#FBFAF7}
 .glass{background:var(--glass-bg);-webkit-backdrop-filter:var(--glass);backdrop-filter:var(--glass);border:var(--glass-line);box-shadow:var(--glass-shadow);border-radius:20px}
 @media (max-width:760px){:root{--glass:blur(8px)}}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass{background:rgba(255,255,255,.88)}}
@@ -276,6 +285,7 @@ a:hover{color:var(--ink)}
 .hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(38px,4.4vw,58px);line-height:1.05;letter-spacing:-.01em;color:var(--ink);text-wrap:pretty}
 .hero__sub{margin:0;max-width:34em;font-size:17px;line-height:1.7;color:var(--muted);text-wrap:pretty}
 .hero__ctas{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
+.wa-note{flex-basis:100%;margin:0;font-size:15px;line-height:1.6;color:var(--muted);text-wrap:pretty}
 .sit{margin:12px 0 4px}
 .sit p{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--gold-d)}
 .sit ul{margin:0;padding:0;list-style:none;border-top:1px solid var(--ink)}
@@ -302,13 +312,14 @@ a:hover{color:var(--ink)}
 .area{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:20px clamp(32px,6vw,96px);padding:clamp(28px,4vw,48px);border-radius:24px}
 .area+.area{margin-top:16px}
 .area h3{margin:0 0 12px;font-family:var(--serif);font-weight:500;font-size:clamp(28px,2.6vw,36px);line-height:1.1;color:var(--ink)}
-.area--main{box-shadow:inset 0 1px 0 #fff,inset 0 3px 0 var(--ink),0 24px 60px -30px rgba(11,17,32,.35)}
+.area--main{box-shadow:inset 0 1px 0 #fff,inset 0 3px 0 var(--ink),0 20px 50px -30px rgba(11,17,32,.28)}
 .area--main h3{font-size:clamp(36px,4vw,54px)}
 .area p{margin:0 0 20px;max-width:30em;color:var(--muted)}
 .area__links{display:flex;flex-wrap:wrap;gap:4px 28px}
 .area__foot{grid-column:1/-1;display:flex;justify-content:flex-end;padding-top:8px}
-.area__foot .btn{border-radius:999px;padding:0 26px;box-shadow:0 14px 30px -14px rgba(20,29,51,.55);transition:background .2s,transform .2s,box-shadow .2s}
-.area__foot .btn:hover{transform:translateY(-2px);box-shadow:0 18px 34px -14px rgba(20,29,51,.6)}
+/* só a área prioritária tem botão cheio; nas outras, contorno */
+.area:not(.area--main) .area__foot .btn{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.area:not(.area--main) .area__foot .btn:hover{background:var(--ink);color:#fff}
 @media (max-width:760px){.area__foot{justify-content:stretch}.area__foot .btn{width:100%}}
 .area__links a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:16px;font-weight:600}
 .area__links a .ico{font-size:18px}
@@ -328,7 +339,7 @@ a:hover{color:var(--ink)}
 .about__txt li strong{color:var(--ink);font-weight:600}
 .cred{position:relative;width:100%;max-width:520px;justify-self:center;padding:22px 0 0 22px}
 .cred::before{content:"";position:absolute;top:0;left:0;right:22px;bottom:22px;border:1px solid var(--gold);border-radius:36px}
-.cred__card{position:relative;aspect-ratio:4/5;border-radius:32px;overflow:hidden;background:radial-gradient(80% 60% at 50% 30%,#1A2540 0%,#0B1120 70%);box-shadow:0 30px 60px -30px rgba(15,23,42,.45);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:40px;text-align:center;color:#CBD5E1}
+.cred__card{position:relative;aspect-ratio:4/5;border-radius:32px;overflow:hidden;background:radial-gradient(80% 60% at 50% 30%,#1A2540 0%,#0B1120 70%);box-shadow:0 20px 44px -28px rgba(15,23,42,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:40px;text-align:center;color:#CBD5E1}
 .cred__card img{width:min(62%,260px);height:auto}
 .cred__card dl{margin:0;display:grid;gap:14px;width:100%;max-width:300px}
 .cred__card dl div{display:flex;flex-direction:column;gap:2px;padding-top:14px;border-top:1px solid rgba(197,160,89,.25)}
@@ -350,6 +361,7 @@ a:hover{color:var(--ink)}
 .faq__head{display:flex;flex-direction:column;gap:18px;max-width:420px;position:sticky;top:112px}
 .faq__list{display:flex;flex-direction:column;gap:10px}
 .qa{border-radius:18px}
+.qa.glass{box-shadow:none}
 .qa summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:64px;padding:16px 20px 16px 24px;cursor:pointer;font-family:var(--serif);font-size:clamp(21px,1.9vw,25px);font-weight:500;line-height:1.25;color:var(--ink)}
 .qa summary::-webkit-details-marker{display:none}
 .qa summary:hover{color:var(--gold-d)}
@@ -383,7 +395,7 @@ a:hover{color:var(--ink)}
 .ftr__legal div{display:flex;flex-wrap:wrap;gap:24px}
 .ftr__legal a{color:#94A3B8;font-size:13px;display:inline}
 
-.wa{position:fixed;right:clamp(16px,3vw,32px);bottom:clamp(16px,3vw,32px);z-index:60;width:60px;height:60px;border-radius:50%;background:#128C4A;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px -8px rgba(11,17,32,.5);transition:transform .2s}
+.wa{position:fixed;right:clamp(16px,3vw,32px);bottom:clamp(16px,3vw,32px);z-index:60;width:60px;height:60px;border-radius:50%;background:#128C4A;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px -8px rgba(11,17,32,.5);transition:transform .2s,opacity .2s,visibility .2s}
 .wa:hover{transform:scale(1.06);color:#fff}
 .wa svg{width:30px;height:30px;fill:currentColor}
 .btn .wa-i{width:20px;height:20px;fill:currentColor}
@@ -397,26 +409,34 @@ a:hover{color:var(--ink)}
   .h2{font-weight:400}
   .btn{min-height:50px;padding:0 22px;font-size:15px}
   .sit a{min-height:52px;font-size:21px;font-weight:400}
+  /* topo compacto: a lista de situações aparece antes; a OAB já está na legenda da foto */
+  .hero__in{padding-top:20px;gap:18px}
+  .hero__txt{gap:14px}
+  .hero__txt>.eyebrow{display:none}
+  .hero h1{font-size:34px}
+  .hero__sub{font-size:16px;line-height:1.55}
+  .hero__ctas .link{order:1}
+  .portrait{grid-template-columns:64px 1fr;gap:14px}
+  .sit{margin:4px 0}
+  .sit a{padding:8px 2px}
   .area h3,.area--main h3{font-weight:400}
   .glass{box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 12px 30px -24px rgba(11,17,32,.3)}
   .area--main{box-shadow:inset 0 1px 0 #fff,inset 0 2px 0 var(--ink),0 12px 30px -24px rgba(11,17,32,.3)}
   .qa summary{font-size:20px;font-weight:400;min-height:56px;padding:12px 16px 12px 20px}
   .qa__a{padding:0 20px 20px}
   .wa{width:54px;height:54px}.wa svg{width:26px;height:26px}
+  /* fx.js: some enquanto o botão principal do topo não passou, para não cobrir a lista */
+  .wa.is-off{opacity:0;visibility:hidden}
 }
 /* único movimento automático: a entrada do topo ao carregar */
-@keyframes rv{from{opacity:0;translate:0 16px}to{opacity:1;translate:0 0}}
+@keyframes rv{from{opacity:0;translate:0 10px}to{opacity:1;translate:0 0}}
 .js .hero__txt>*,.js .phero>*{animation:rv .8s cubic-bezier(.2,.7,.2,1) both}
 .js .hero__txt>:nth-child(2),.js .phero>:nth-child(2){animation-delay:.08s}
 .js .hero__txt>:nth-child(3),.js .phero>:nth-child(3){animation-delay:.16s}
 .js .hero__txt>:nth-child(4),.js .phero>:nth-child(4){animation-delay:.24s}
-.js .sit li{animation:rv .7s cubic-bezier(.2,.7,.2,1) both}
-.js .sit li:nth-child(1){animation-delay:.3s}.js .sit li:nth-child(2){animation-delay:.38s}.js .sit li:nth-child(3){animation-delay:.46s}
-.js .sit li:nth-child(4){animation-delay:.54s}.js .sit li:nth-child(5){animation-delay:.62s}.js .sit li:nth-child(6){animation-delay:.7s}
-.js .hero__txt>:nth-child(5){animation-delay:.8s}
+.js .hero__txt>:nth-child(5){animation-delay:.32s}
 .js .portrait{animation:rv 1s cubic-bezier(.2,.7,.2,1) .15s both}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-.js .hero__txt>.sit{animation:none}
 
 .crumbs{max-width:calc(1200px + 2*var(--pad-x));margin:0 auto;padding:28px var(--pad-x) 0;font-size:14px;color:var(--soft)}
 .crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
@@ -446,6 +466,16 @@ a:hover{color:var(--ink)}
 .prose th,.prose td{padding:14px 16px 14px 0;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 .prose th{font-size:15px;font-weight:600;color:var(--ink)}
 .prose tr:last-child td{border-bottom:0}
+/* tabela com texto longo: no celular cada linha vira título + texto */
+@media (max-width:760px){
+  .prose table.stack{min-width:0}
+  .stack,.stack tbody,.stack tr,.stack td{display:block}
+  .stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .stack tr{padding:16px 0;border-bottom:1px solid var(--line)}
+  .stack tr:last-child{border-bottom:0}
+  .prose .stack td{padding:0;border:0}
+  .prose .stack td:first-child{margin-bottom:4px;font-size:16px;font-weight:600;color:var(--ink)}
+}
 .links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0 24px;margin:0 0 20px;border-top:1px solid var(--line)}
 .prose .links a,.related a{display:flex;flex-direction:column;gap:4px;padding:18px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
 .prose .links a:hover strong,.related a:hover strong{color:var(--gold-d)}
@@ -554,8 +584,9 @@ a:hover{color:var(--ink)}
   <div class="hero__ctas">
     <a class="btn btn--gold" data-wa href="https://wa.me/5584997010660?text=Ol%C3%A1%2C%20Dra.%20Thayn%C3%A1%21%20Trabalho%20%28ou%20trabalhei%29%20al%C3%A9m%20do%20hor%C3%A1rio%20e%20n%C3%A3o%20recebi%20horas%20extras." target="_blank" rel="noopener"><svg class="wa-i" aria-hidden="true"><use href="#i-wa"/></svg><span class="long">Falar com a advogada no WhatsApp</span><span class="short">Falar no WhatsApp</span></a>
     <a class="link" href="#duvidas">Ver perguntas frequentes</a>
+    <p class="wa-note">Conte em poucas palavras o que aconteceu. A conversa é protegida pelo sigilo profissional.</p>
   </div>
-  <p class="art-meta">Por <a href="/#sobre">Dra. Thayná Cabral</a>, advogada, OAB/RN 21.175 · Atualizado em <time class="upd" datetime="2026-11-14">14 de novembro de 2026</time></p>
+  <p class="art-meta">Por <a href="/#sobre">Dra. Thayná Cabral</a>, advogada, OAB/RN 21.175 · Atualizado em <time class="upd" datetime="2026-12-23">23 de dezembro de 2026</time></p>
 </section>
 
 <div class="layout">
@@ -582,7 +613,7 @@ a:hover{color:var(--ink)}
 </ul>
 <p>Cargos de gestão com poder de mando e gratificação de pelo menos 40%, e trabalho externo sem possibilidade de controle, podem estar fora do controle de jornada (art. 62 da CLT). Cada caso precisa ser analisado.</p>
     <div class="fontes"><strong>Fontes oficiais</strong><ul><li><a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm" target="_blank" rel="noopener">Consolidação das Leis do Trabalho (CLT, Decreto-Lei 5.452/1943)</a></li><li><a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" target="_blank" rel="noopener">Constituição Federal de 1988</a></li></ul></div>
-    <p class="note">Conteúdo informativo, atualizado em <time class="upd" datetime="2026-11-14">14 de novembro de 2026</time>. Cada caso tem particularidades e precisa de análise individual dos documentos.</p>
+    <p class="note">Conteúdo informativo, atualizado em <time class="upd" datetime="2026-12-23">23 de dezembro de 2026</time>. Cada caso tem particularidades e precisa de análise individual dos documentos.</p>
   </article>
   <aside class="aside glass" aria-label="Fale com a advogada">
     <div class="aside__who">
@@ -621,6 +652,10 @@ a:hover{color:var(--ink)}
       <details class="qa glass">
         <summary><h3>Posso cobrar horas extras de quanto tempo?</h3><span class="plus" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></summary>
         <div class="qa__a"><p>Dos últimos 5 anos, contados da data da ação, desde que a ação seja proposta em até 2 anos após o fim do contrato.</p></div>
+      </details>
+      <details class="qa glass">
+        <summary><h3>Como são cobrados os honorários?</h3><span class="plus" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></summary>
+        <div class="qa__a"><p>Os honorários são apresentados de forma transparente na primeira conversa, em contrato escrito, de acordo com a tabela da OAB/RN e a natureza do seu caso.</p></div>
       </details>
     </div>
   </div>
