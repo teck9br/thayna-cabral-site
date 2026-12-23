@@ -380,11 +380,14 @@ a:hover{color:var(--ink)}
 .crumbs{max-width:calc(1200px + 2*var(--pad-x));margin:0 auto;padding:28px var(--pad-x) 0;font-size:14px;color:var(--soft)}
 .crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .crumbs li+li::before{content:"/";margin-right:8px;color:var(--gold)}
-.crumbs a{color:var(--muted)}
+.crumbs a{display:inline-block;margin:-11px 0;padding:11px 0;color:var(--muted)}
 .crumbs a:hover{color:var(--ink)}
 .phero{max-width:calc(1200px + 2*var(--pad-x));margin:0 auto;padding:clamp(28px,4vw,56px) var(--pad-x) clamp(40px,5vw,72px);display:flex;flex-direction:column;gap:22px}
 .phero h1{margin:0;max-width:16em;font-family:var(--serif);font-weight:500;font-size:clamp(38px,4.6vw,62px);line-height:1.05;letter-spacing:-.01em;color:var(--ink);text-wrap:balance}
 .phero .hero__sub{max-width:38em}
+/* seções seguidas sem mudança de fundo: um espaço só entre elas */
+.sec:not(.sec--sand)+.sec:not(.sec--sand){padding-top:0}
+.phero+.sec{padding-top:clamp(8px,2vw,24px)}
 .layout{max-width:calc(1200px + 2*var(--pad-x));margin:0 auto;padding:clamp(40px,5vw,64px) var(--pad-x) var(--sec-y);border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:clamp(40px,5vw,80px);align-items:start}
 @media (max-width:959px){.layout{grid-template-columns:minmax(0,1fr)}}
 .prose{max-width:40em;color:var(--text)}
@@ -405,9 +408,11 @@ a:hover{color:var(--ink)}
 .prose th,.prose td{padding:14px 16px 14px 0;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 .prose th{font-size:15px;font-weight:600;color:var(--ink)}
 .prose tr:last-child td{border-bottom:0}
-/* tabela com texto longo: no celular cada linha vira título + texto */
+/* no celular: tabela de 2 colunas cabe na tela; com texto longo ou 3 colunas (.stack), cada linha vira título + texto */
 @media (max-width:760px){
-  .prose table.stack{min-width:0}
+  .prose table{min-width:0}
+  .stack td[data-th]::before{content:attr(data-th) ": ";font-weight:600;color:var(--ink)}
+  .stack td[data-th]+td[data-th]{margin-top:4px}
   .stack,.stack tbody,.stack tr,.stack td{display:block}
   .stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   .stack tr{padding:16px 0;border-bottom:1px solid var(--line)}
@@ -432,7 +437,7 @@ a:hover{color:var(--ink)}
 .aside li{display:flex;gap:10px;align-items:center}
 .aside li .ico{color:var(--gold-d);font-size:17px}
 @media (max-width:959px){.aside{position:static}}
-.related{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 32px;border-top:1px solid var(--ink)}
+.related{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 32px;border-top:1px solid var(--ink)}
 .art-meta{margin:0;font-size:15px;line-height:1.6;color:var(--muted)}
 .art-meta a{color:var(--gold-d);text-decoration:underline;text-decoration-color:rgba(168,133,63,.5);text-underline-offset:4px}
 .answer{margin:0 0 40px;padding:22px 24px;border-left:2px solid var(--gold);background:var(--sand)}
@@ -536,12 +541,12 @@ a:hover{color:var(--ink)}
 <p>O BPC não é aposentadoria: não paga 13º e não deixa pensão. Veja <a href="/blog/como-pedir-bpc-loas/">como pedir o BPC/LOAS passo a passo</a> e <a href="/blog/bpc-loas-renda/">como o INSS calcula a renda</a>.</p>
 <h2 id="caminho-3-comecar-a-contribuir">Caminho 3: começar a contribuir</h2>
 <p>Quem ainda está longe da idade mínima pode começar a pagar. Há três formas para quem não tem emprego:</p>
-<div class="table-wrap"><table>
-<tr><th>Plano</th><th>Valor em 2026</th><th>Para quem</th></tr>
-<tr><td>Facultativo baixa renda (5%)</td><td>R$ 81,05</td><td>Dona de casa sem renda própria, de família inscrita no CadÚnico com renda de até 2 salários mínimos</td></tr>
-<tr><td>Plano simplificado (11%)</td><td>R$ 178,31</td><td>Autônomos e facultativos que contribuem sobre o salário mínimo</td></tr>
-<tr><td>MEI</td><td>5% do salário mínimo, mais ISS ou ICMS</td><td>Pequeno empreendedor formalizado</td></tr>
-</table></div>
+<div class="table-wrap"><table class="stack" role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader">Plano</th><th role="columnheader">Valor em 2026</th><th role="columnheader">Para quem</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell">Facultativo baixa renda (5%)</td><td role="cell" data-th="Valor em 2026">R$ 81,05</td><td role="cell" data-th="Para quem">Dona de casa sem renda própria, de família inscrita no CadÚnico com renda de até 2 salários mínimos</td></tr>
+<tr role="row"><td role="cell">Plano simplificado (11%)</td><td role="cell" data-th="Valor em 2026">R$ 178,31</td><td role="cell" data-th="Para quem">Autônomos e facultativos que contribuem sobre o salário mínimo</td></tr>
+<tr role="row"><td role="cell">MEI</td><td role="cell" data-th="Valor em 2026">5% do salário mínimo, mais ISS ou ICMS</td><td role="cell" data-th="Para quem">Pequeno empreendedor formalizado</td></tr>
+</tbody></table></div>
 <p>Nos planos de 5% e 11%, a aposentadoria é só por idade e de um salário mínimo. Quem começa aos 60 anos precisa de 15 anos de pagamento: por isso, para muitos, o BPC aos 65 é a saída mais próxima.</p>
 <h2 id="da-para-pagar-o-inss-atrasado">Dá para pagar o INSS atrasado?</h2>
 <p>Depende. O <strong>autônomo</strong> que comprova que trabalhou num período pode pagar as contribuições daquele tempo, com juros e multa. Já o <strong>facultativo</strong> (dona de casa, estudante) não pode pagar meses anteriores à inscrição no INSS. Antes de pagar atrasados, faça as contas: em alguns casos o valor é alto e não resolve.</p>
